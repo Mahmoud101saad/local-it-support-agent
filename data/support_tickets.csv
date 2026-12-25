@@ -1,0 +1,16 @@
+ticket_id,category,priority,status,resolution_hours
+1,Password,High,Closed,0.25
+2,Hardware,Medium,Closed,4
+3,VPN,High,Closed,2
+4,Software,Low,Closed,8
+5,Password,High,Closed,0.5
+6,Hardware,High,Open,
+7,VPN,Critical,Closed,1
+8,Software,Medium,Open,
+9,Password,Medium,Closed,0.25
+10,Hardware,Low,Closed,6
+11,VPN,High,Open,
+12,Email,Medium,Closed,3
+13,Software,Low,Closed,10
+14,Email,High,Open,
+15,Password,High,Closed,0.5
